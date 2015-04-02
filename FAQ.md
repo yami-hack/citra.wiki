@@ -28,4 +28,4 @@ There are no specific hardware requirements for Citra - any modern x86/x64 syste
 
 #### I think what you guys are doing is awesome, I've read the above, am not a developer, but still want to support the project! What can I do?
 
-That's awesome! Such support is what motivates us to keep working :) Stick around and keep motivating our work! If you're interested in donating,please [Donate Here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=K899FANUJ2ZXW)  (no matter how small!), which we would use to buy systems and games to test with, or pay for infrastructure and web costs.
+That's awesome! Such support is what motivates us to keep working :) Stick around and keep motivating our work! If you're interested in donating, please [donate here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=K899FANUJ2ZXW), which will be used to buy systems and games to test with, as well as paying for infrastructure and web costs.
