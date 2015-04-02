@@ -1,4 +1,4 @@
-This is a very incomplete overview of useful information to get started with 3DS development. (Please add anything that's missing :)
+This is a very incomplete overview of useful information to get started with 3DS development. Please add anything that's missing :)
 
 ### 3DS Hardware/Software
 * [3DBrew](http://3dbrew.org/wiki/Main_Page) is probably the best resource for the 3DS hardware/software internals
