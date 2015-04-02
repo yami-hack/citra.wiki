@@ -5,7 +5,7 @@ That's awesome, contributions are welcome! Please start by forking the project, 
 
 #### I want to run Pokemon/Zelda/Mario/X/Y/Z, but I can't figure out how!
 
-Currently, no retail games/software will work on Citra, and that is not likely to change anytime soon. Check back in a few months/years.
+Currently, no retail games/software are playable on Citra,only some games run at very low fps(unplayable state) sooner games will come to playable state. Check back regularly for more updates.
 
 #### I want to run backups of retail titles that I own, how can I do that?
 
