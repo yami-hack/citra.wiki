@@ -4,4 +4,4 @@ Dyncom originally supported ARM7 (ARMv5) and partial ARMv6 only. We added in the
 
 There are plans to implement a dynamic recompiler that will fallback into dyncom for unimplemented instructions, work has been started on that but very less progress.
 
-There are no plans for emulating the ARM9 chip in the 3DS, which is mainly used for security purposes as well as DS games. 
+There are no plans for emulating the ARM9 chip in the 3DS, which is mainly used for security purposes as well as DS games.  
