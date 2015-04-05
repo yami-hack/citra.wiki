@@ -3,7 +3,7 @@
 ![Keymapping](https://i.imgur.com/QSWniGd.png)
 
 **C Prefix**: C-Stick  
-**D Prefix**: D-Pad 
+**D Prefix**: D-Pad
 
 ***
 
