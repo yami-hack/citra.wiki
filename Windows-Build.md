@@ -30,3 +30,4 @@ cd citra
 * Open the solution file (citra.sln) in Visual Studio 2013
   * Depending on which frontend (GLFW or Qt) you want to build or run, select "citra" or "citra-qt" in the Solution Explorer, right-click and "Set as StartUp Project".
   * Press F5 or select Build → Rebuild Solution in the menu.
+  * Drag and drop any dumps, homebrews to start.
