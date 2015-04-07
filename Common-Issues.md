@@ -8,6 +8,3 @@
 ![8](http://i.imgur.com/foNxdm9.png?1)
 
 * QT 5.3 is known to fail in windows building citra. Install QT 5.3.1 or greater for the result.
-
-NOTE: If your issue is still not resolved feel free to contact us in [freenode](https://webchat.freenode.net/)
-@ #citra.
