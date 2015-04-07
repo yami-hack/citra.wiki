@@ -7,3 +7,5 @@ Windows Building:-
 ![8](http://i.imgur.com/foNxdm9.png?1)
 
 * QT 5.3 is known to fail in windows building citra. Install QT 5.3.1 or greater for the result.
+
+* NOTE: If you didnot find solution feel free to ask us at [freenode](https://webchat.freenode.net/) @ #citra channel.
