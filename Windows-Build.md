@@ -4,7 +4,7 @@ On Windows, all light-weight dependencies are automatically included within the 
 * **[Visual Studio 2013 Community](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)**.
 ![1](http://i.imgur.com/dKwPHW8.png)
 * **[CMake](http://www.cmake.org/cmake/resources/software.html)** - Used to generate Visual Studio project files.
-![2](http://i.imgur.com/eUdHwBb.png)
+![2](http://i.imgur.com/JEabR4V.png)
 * **Git** - I recommend [msysgit](http://msysgit.github.io/).
 ![3](http://i.imgur.com/3LkRNEb.png)
 * While installing Git Bash, you can tell it to include Git in your system path. (Choose the "Use Git from the Windows Command Prompt" option.) If you missed that, don't worry, you'll just have to manually tell CMake where your git executable is, since it's used to include version info into the built executable.
