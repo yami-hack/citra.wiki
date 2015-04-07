@@ -5,3 +5,12 @@ Windows Building:-
 * Also, make sure platforms/qwindows.dll in the application directory. If not there you will find it in C:\Qt\5.4\msvc2013_64_opengl\plugins\platforms by default. Just copy it.
 
 * QT 5.3 is known to fail in windows building citra. Install QT 5.3.1 or greater for the result.
+
+OSX Building:-
+..........................
+
+Linux Building:-
+..........................
+
+Others:-
+..........................
