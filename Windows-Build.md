@@ -51,4 +51,4 @@ NOTE: Citra by default downloads to C:\Users\<user name>\citra
   * Press F5 or select Build → Rebuild Solution in the menu.
 ![18](http://i.imgur.com/x30ZhtE.png)
 
-** NOTE: Please refer to [Common Issues](https://github.com/citra-emu/citra/wiki/Common-Issues) if any errors. If you didnot find solution feel free to ask us at [freenode](https://webchat.freenode.net/) @ #citra channel.
+* NOTE: Please refer to [Common Issues](https://github.com/citra-emu/citra/wiki/Common-Issues) if any errors. If you didnot find solution feel free to ask us at [freenode](https://webchat.freenode.net/) @ #citra channel.
