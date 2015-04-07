@@ -9,7 +9,7 @@ Currently, no retail games/software are fully playable on Citra. The few games t
 
 #### I want to run backups of retail titles that I own, how can I do that?
 
-Refer to [[Decryption]]. 
+Refer to [[Decryption]].  
 
 #### I'd like to be a beta tester, how can I help?
 
