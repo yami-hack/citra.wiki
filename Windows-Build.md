@@ -30,7 +30,7 @@ cd citra
 ```
 ![9](http://i.imgur.com/pEugYrc.png?2)
 
-NOTE: Citra by default downloads to C:\Users\<user-name>\citra
+NOTE: Citra by default download's to C:\Users\<user-name>\citra
 
 ### Building
 * Open cmake-gui and point it to the Citra directory. Default:C:\Users\<user name>\citra
