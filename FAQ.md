@@ -13,7 +13,8 @@ Refer to [[Decryption]].
 
 #### I'd like to be a beta tester, how can I help?
 
-Unfortunately, we're not really at the point yet where beta testers (who don't have any developer experience) would be useful to the project. Commercial games will not run, and the amount of homebrew available to test with is very limited at this time. However, if you're able to compile/tweak/test homebrew applications, we are very interested in new demos that exercise different 3DS features. If this is you, please share your results on IRC and/or create an Issue with a link to the homebrew application.
+Unfortunately, we're not really at the point yet where beta testers (who don't have any developer experience) would be useful to the project. Commercial games will not run, and the amount of homebrew available to test with is very limited at this time. However, if you're able to compile/tweak/test homebrew applications, we are very interested in new demos that exercise different 3DS features. If this is you, please share your results on IRC
+[freenode](https://webchat.freenode.net/) @#citra and/or create an Issue with a link to the homebrew application.
 
 
 #### What operating systems are supported?
