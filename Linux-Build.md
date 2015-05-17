@@ -19,7 +19,7 @@ You'll need to download and install the following to build Citra:
 
 ### Building GLFW:
 
-On Debian, install dependencies with `apt-get install xorg-dev` and `apt-get install libglu1-mesa-dev`. Then compile using these commands from a terminal:
+On Debian, install dependencies with `apt-get install xorg-dev libglu1-mesa-dev`. Then compile using these commands from a terminal:
 
 ```
 git clone https://github.com/glfw/glfw.git
