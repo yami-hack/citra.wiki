@@ -8,7 +8,7 @@ You'll need to download and install the following to build Citra:
  * Deb: You should probably build this from source. Directions are below. 
  * Arch: `pacman -S glfw`
 * [Qt](http://qt-project.org/downloads)
- * Deb: `apt-get install qtbase5-dev` or `apt-get install libqt4-dev`
+ * Deb: `apt-get install qtbase5-dev libqt5opengl5-dev` or `apt-get install libqt4-dev libqt4-opengl-dev`
  * Arch: `pacman -S qt5` or `pacman -S qt4`
 * GCC v4.7+ (for C++11 support)
  * Deb: `apt-get install build-essential`
