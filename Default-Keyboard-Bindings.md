@@ -1,10 +1,10 @@
 # Default Keyboard Bindings
 
-![Keymapping](https://i.imgur.com/QSWniGd.png)
+![Keymapping](https://i.imgur.com/b8RwQdQ.png)
 
 **C Prefix**: C-Stick  
 **D Prefix**: D-Pad
 
 ***
 
-[For reference](http://www.keyboard-layout-editor.com/#/layouts/5fca90c568ea36c307675794678a24c2)
+[For reference](http://www.keyboard-layout-editor.com/#/layouts/85324ddb07f9027377634589d207d039)
