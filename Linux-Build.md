@@ -1,4 +1,4 @@
-An unofficial PKGBUILD of Citra is available for Arch Linux on the [AUR](https://aur.archlinux.org/packages/citra-git/PKGBUILD).
+An unofficial PKGBUILD of Citra is available for Arch Linux on the [AUR](https://aur.archlinux.org/packages/citra-git/).
 
 ### Dependencies:
 
