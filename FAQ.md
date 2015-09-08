@@ -5,7 +5,7 @@ Games need to be decrypted on a 3DS before being usable in Citra. This is a tech
 
 #### I'd like to make a patch/develop/contribute to the project.
 
-If you're interested in contributing, forking the project here in GitHub, and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is heavily recommended that you join our development channel (#citra-dev @ Freenode) to coordinate with the developers beforehand. Make sure to review our Please also review our [coding guidelines](https://github.com/citra-emu/citra/blob/master/CONTRIBUTING.md). If you're looking for ideas on things to work on, try checking the [TODO list](https://docs.google.com/document/d/1SWIop0uBI9IW8VGg97TAtoT_CHNoP42FzYmvG1F4QDA) for inspiration.
+If you're interested in contributing, fork the project here in GitHub, and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is heavily recommended that you join our development channel (#citra-dev @ Freenode) to coordinate with the developers beforehand. Make sure to review our Please also review our [coding guidelines](https://github.com/citra-emu/citra/blob/master/CONTRIBUTING.md). If you're looking for ideas on things to work on, try checking the [TODO list](https://docs.google.com/document/d/1SWIop0uBI9IW8VGg97TAtoT_CHNoP42FzYmvG1F4QDA) for inspiration.
 
 
 #### I want to run Pokemon/Zelda/Mario/etc. but I can't figure out how!
@@ -37,4 +37,4 @@ There are no specific hardware requirements for Citra - any modern x86-64 system
 
 #### I think what you guys are doing is awesome! I am not a developer, but still want to support the project. What can I do?
 
-That's awesome! Such support is what motivates us to keep working :) Stick around and keep motivating our work! If you're interested in donating, please join our IRC channel (#citra @ [Frenode](https://webchat.freenode.net/)) and contact a developer. Donations will be used to buy systems and games to test with, as well as paying for infrastructure and web costs.
+That's awesome! Such support is what motivates us to keep working :) Stick around and keep motivating our work! If you're interested in donating, please join our IRC channel (#citra @ [Freenode](https://webchat.freenode.net/)) and contact a developer. Donations will be used to buy systems and games to test with, as well as paying for infrastructure and web costs.
