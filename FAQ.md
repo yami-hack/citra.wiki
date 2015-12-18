@@ -1,6 +1,6 @@
 #### I've dumped my game, but when I load it Citra crashes/prints a bunch of gibberish to the console!
 
-Games need to be decrypted on a 3DS before being usable in Citra. This is a technical limitation and it is unlikely that it can be removed in the foreseeable future. To decrypt your games, you will need to have a 3DS system running firmware 9.2 or lower and follow the [[Decryption]] guide.
+Games need to be decrypted on a 3DS before being usable in Citra. This is a technical limitation and it is unlikely that it can be removed in the foreseeable future. To decrypt your games, you will need to have a 3DS system running firmware 9.2 or lower and follow the [[Dumping Game Cartridges]] guide.
 
 
 #### I'd like to make a patch/develop/contribute to the project.
@@ -15,7 +15,7 @@ Currently, no retail games/software are fully playable on Citra. The few games t
 
 #### I want to run backups of retail titles that I own, how can I do that?
 
-Refer to [[Decryption]].  
+Refer to [[Dumping Game Cartridges]].  
 
 
 #### I'd like to be a beta tester, how can I help?
