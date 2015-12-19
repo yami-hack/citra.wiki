@@ -27,8 +27,8 @@ At this point, we need to download a lot of stuff and put it in the right spot.
 
 - The [Homebrew Starter Kit](https://smealum.github.io/ninjhax2/starter.zip) - Note: this also contains the homebrew launcher and some homebrew, including an FTP client for sending files over to a computer without removing the SD card if you so desire. For more information, you can check out the guide on [The Homebrew Launcher website](http://smealum.github.io/3ds/).
 - [Brahma2](https://github.com/delebile/Brahma2) must be downloaded and placed within sd:/3ds/brahma2.
-- [Uncart](https://github.com/citra-emu/uncart)  must be downloaded and placed within sd:/3ds/brahma.
-- [Decrypt9](https://github.com/archshift/Decrypt9)  must be downloaded and placed within sd:/3ds/brahma.
+- [Uncart](https://github.com/citra-emu/uncart)  must be downloaded and placed within sd:/brahma.
+- [Decrypt9](https://github.com/archshift/Decrypt9)  must be downloaded and placed within sd:/brahma.
 
 On N3DS units, it's possible to do this without removing the SD card!  Within the N3DS Home Menu, hit the "System Settings" icon, select "Data Management" and then "Micro SD Management." From there, the N3DS will provide instructions on how to access the N3DS from your computer over wifi. Place the extracted contents in the locations mentioned above.
 
