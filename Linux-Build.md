@@ -44,8 +44,7 @@ The `--recursive` option automatically clones the required Git submodules too.
 ### Building Citra:
 
 ```
-mkdir build
-cd build
+mkdir build && cd build
 cmake ..
 make
 sudo make install (currently doesn't work, needs to be fixed)
