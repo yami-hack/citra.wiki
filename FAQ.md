@@ -1,8 +1,8 @@
-#### Can this run Pokémon games?
+#### Can Citra run Pokémon games?
 
 Not at the moment.
 
-#### Can this run \<game\>?
+#### Can Citra run \<game\>?
 
 Maybe. Assuming it isn't fully playable, however, is a good assumption to make for the time being.
 
