@@ -4,7 +4,7 @@ Not at the moment.
 
 #### Can this run \<game\>?
 
-It depends; assuming it isn't fully playable, however, is a good assumption to make for the time being.
+Maybe. Assuming it isn't fully playable, however, is a good assumption to make for the time being.
 
 #### When I try to start any game, Citra immediatelly crashes!
 
