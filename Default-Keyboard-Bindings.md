@@ -1,5 +1,3 @@
-# Default Keyboard Bindings
-
 ![Keymapping](https://i.imgur.com/b8RwQdQ.png)
 
 **C Prefix**: C-Stick  
