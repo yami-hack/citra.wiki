@@ -20,7 +20,7 @@ Citra is not affiliated with Nintendo in any way.
 
 Short answer: You don't. Buy games and dump them with a Nintendo 3DS.
 
-Long answer: Downloading commercial games is illegal and thus strongly frowned upon by the Citra developers. To prevent legal issues, this includes gray areas like downloading games which you purchased earlier. You don't necessarily need to own a 3DS yourself, as you can buy game cartridges and dump them with a friend's console. On the other hand, copying a friend's game dump is considered illegal again. Please note that any mention or discussion of piracy on our discussion forum or IRC channels will result in being banned from our community. 
+Long answer: Downloading commercial games is illegal and thus strongly frowned upon by the Citra developers. To prevent legal issues, this includes gray areas like downloading games which you purchased earlier. You don't necessarily need to own a 3DS yourself, as you can buy game cartridges and dump them with a friend's console. On the other hand, copying a friend's game dump is considered illegal. Please note that any mention or discussion of piracy on our forum or IRC channels will result in being banned from our community. 
 
 Please refer to [[Dumping Game Cartridges]] for guidance on how to dump games for use with Citra.
 
