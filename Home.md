@@ -12,6 +12,6 @@ If you would like to contribute please take a took at the [Contributor's Guide](
 
 ### Building
 
-* __Windows__: [[Windows Build]]
-* __Linux__: [[Linux Build]]
-* __OS X__: [[OS X Build]]
+* __Windows__: [[Building For Windows]]
+* __Linux__: [[Building For Linux]]
+* __OS X__: [[Building For OS X]]
