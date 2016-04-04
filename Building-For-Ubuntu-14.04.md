@@ -31,8 +31,10 @@ The following instructions install `cmake` to `~\cmake`:
 
 ### Compile
 
-    mkdir citra/build
-    cd citra/build
+    cd citra
+    mkdir build
+    cd build
+    expect CC=gcc-5
     export CXX=g++-5
     ~/cmake/bin/cmake .. -DCMAKE_BUILD_TYPE=Release -DCITRA_FORCE_QT4=ON
     make
