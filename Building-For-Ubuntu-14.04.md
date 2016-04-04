@@ -18,18 +18,18 @@ These instructions also apply for related distributions based on this Ubuntu LTS
 
 ### cmake
 
-The following instructions install `cmake` to `~\cmake`:
+The following instructions install `cmake` to `~/cmake`:
 
     wget https://cmake.org/files/v3.5/cmake-3.5.1-Linux-x86_64.sh
     sh cmake-3.5.1-Linux-x86_64.sh --prefix=~/cmake
 
 ### SDL2
 
-        wget http://libsdl.org/release/SDL2-2.0.4.tar.gz -O - | tar xz
-        cd SDL2-2.0.4
-        ./configure
-        make
-        make install
+    wget http://libsdl.org/release/SDL2-2.0.4.tar.gz -O - | tar xz
+    cd SDL2-2.0.4
+    ./configure
+    make
+    sudo make install
 
 ## Step 2: Build Citra
 
