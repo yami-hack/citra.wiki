@@ -24,8 +24,9 @@ Long answer: Downloading commercial games is illegal and thus strongly frowned u
 
 Please refer to [[Dumping Game Cartridges]] for guidance on how to dump games for use with Citra.
 
-#### I want to run backups of retail titles that I own, how can I do that?
+#### When launching a game, I get a "Failed to Decrypt Error". I want to run backups of retail titles that I own, how can I do that?
 
+Citra does not natively run dumps of games that have not been decrypted properly. This requires a physical 3DS and the game be owned.
 Refer to [[Dumping Game Cartridges]].
 
 #### Does this mean I can play \<insert retail game here\> on my PC?
@@ -41,6 +42,14 @@ If you're interested in 3DS emulation as an experiment, you may gain something o
 #### Can Citra run Pokémon games?
 
 Not at the moment. While you may have seen screenshots or videos of Citra running Pokemon games, these have been made with non-official builds. Pokemon games do not currently run with our [nightly releases](https://citra-emu.org/page/download).
+
+#### Can I expect Citra to play [GAME] at full-speed?
+Citra cannot currently play most games at full speed, especially games that have 3D graphics.
+
+#### I saw a YouTube video about [GAME], why doesn't it work on the nightly?
+
+Alternative custom branches may have not been merged into master. We only support nightly builds based on master branch. https://github.com/citra-emu/citra
+Unofficial branches are not supported. There may be other branches that are planned to be merged, but must go through vetting first to ensure they are good contributions to the project long term.
 
 ## System requirements and common issues
 
