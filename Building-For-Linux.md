@@ -13,7 +13,7 @@ You'll need to download and install the following to build Citra:
 * GCC v5+ (for C++14 support)
  * Deb: `apt-get install build-essential`
  * Arch: `pacman -S base-devel`
-* [CMake](http://www.cmake.org/)
+* [CMake](http://www.cmake.org/) 3.1+
  * Deb: `apt-get install cmake`
  * Arch: `pacman -S cmake`
 
