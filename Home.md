@@ -13,6 +13,7 @@ Citra is licensed under GPLv2 (or any later version). Refer to the license.txt f
 You may download a precompiled binary from [the website](https://citra-emu.org/), or you can build it yourself.
 * __[Windows Binary Download](http://builds.citra-emu.org/citra/nightly/citra-latest-windows-amd64.7z)__
 * [[Build Instructions for Windows|Building For Windows]]
+* [[Common Issues When Building for Windows|Common Issues]]
 * __[Mac OSX Binary Download](http://builds.citra-emu.org/citra/nightly/citra-latest-osx-amd64.tar.xz)__
 * [[Build Instructions for Mac OSX|Building For OS X]]
 * __[Linux Binary Download](http://builds.citra-emu.org/citra/nightly/citra-latest-linux-amd64.tar.xz)__
