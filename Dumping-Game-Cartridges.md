@@ -17,7 +17,7 @@ This guide focuses on how do dump games in Windows, but since all of the program
 **For 3DSes with firmwares older than 7.x when decrypting a 7.x firmware or newer game** 
 - slot0x25KeyX.bin with the key.  You have to create the file and find the key yourself.
 
-- OR: 3DS with a way to load Homebrew (includes 4.1 to 10.7) and [braindump](https://gbatemp.net/threads/braindump-prerelease-dump-game-contents-on-any-system-version.400920/) (instructions on the page)
+- OR: 3DS with a way to load Homebrew (includes 4.1 to 10.7) and [braindump](https://gbatemp.net/threads/braindump-userland-game-dumping.407332/) (instructions on the page)
 
 <br/>
 
