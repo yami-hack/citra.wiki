@@ -1,4 +1,4 @@
-These instructions also apply for related distributions based on this Ubuntu LTS version. We strongly recommend updating to Ubuntu 16.04 LTS instead when it's released (scheduled for late April 2016).
+These instructions also apply for related distributions based on this Ubuntu LTS version. **We strongly recommend updating to Ubuntu 16.04 LTS instead**.
 
 ## Step 1: Prerequisites
 
