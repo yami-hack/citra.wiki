@@ -6,7 +6,6 @@ This guide focuses on how do dump games in Windows, but since all of the program
 
 - [Homebrew Starter Kit](https://smealum.github.io/ninjhax2/starter.zip)
 - [Brahma2](https://github.com/delebile/Brahma2)  
-- [Libkhax](https://github.com/Myriachan/libkhax)  
 - [Uncart](https://github.com/citra-emu/uncart)  
 - [Decrypt9](https://github.com/archshift/Decrypt9)  
 - [xorer](https://github.com/archshift/xorer)  
