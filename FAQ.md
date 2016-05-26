@@ -33,7 +33,7 @@ Refer to [[Dumping Game Cartridges]].
 
 Citra can, ostensibly, "play" many different games, including The Legend of Zelda: Ocarina of Time and Animal Crossing. 
 
-Many games, however, will not load at all, only showing a black screen. Many other games will only show the title screen and then freeze, or crash.
+Many games, however, will not load at all—only showing a black screen. Many other games will only show the title screen and then freeze or crash.
 
 You can expect many games to run slowly, though, and to exhibit many gameplay and graphical glitches.
 
