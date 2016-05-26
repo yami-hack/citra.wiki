@@ -31,8 +31,8 @@ If you have any questions about Citra, first check these pages:
 
 If you don't see your question answered there, feel free to ask at these places:
 * [Citra's Forums](https://discuss.citra-emu.org/)
-* The #citra IRC Channel on [freenode](http://webchat.freenode.net/) (irc.freenode.net:6667)
-* The #citra-dev IRC Channel on [freenode](http://webchat.freenode.net/) (irc.freenode.net:6667)
+* The #citra IRC Channel on [freenode](http://webchat.freenode.net/) (chat.freenode.net:6667 / SSL: 6697)
+* The #citra-dev IRC Channel on [freenode](http://webchat.freenode.net/) (chat.freenode.net:6667 / SSL: 6697)
 
 ## Development
 
