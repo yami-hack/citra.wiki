@@ -52,5 +52,5 @@ Using these guides, you can configure Citra to make your life easier:
 
 Now that everything is setup, you can take a look at these places to see what needs to be done:
 * [TODO List](https://docs.google.com/document/d/1SWIop0uBI9IW8VGg97TAtoT_CHNoP42FzYmvG1F4QDA)
-* The #citra IRC Channel on [freenode](http://webchat.freenode.net/) (irc.freenode.net:6667)
-* The #citra-dev IRC Channel on [freenode](http://webchat.freenode.net/) (irc.freenode.net:6667)
+* The #citra IRC Channel on [freenode](http://webchat.freenode.net/) (chat.freenode.net:6667 / SSL: 6697)
+* The #citra-dev IRC Channel on [freenode](http://webchat.freenode.net/) (chat.freenode.net:6667 / SSL: 6697)
