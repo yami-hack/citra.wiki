@@ -44,6 +44,8 @@ For now the procedure to dump the Config Savegame is Linux-only. It assumes you 
 - A 3DS with a firmware of 9.2 or lower
 - A SD Card to contain the dumped NAND (> 1GB)
 
+- OR: 3DS with a way to load Homebrew and [3dsutils](https://github.com/citra-emu/3dsutils)
+
 #### **Step 1 – Dumping NAND**
 Boot the [gateway launcher](http://www.gateway-3ds.com/downloads) using the Launcher.dat file placed at the root of the SD Card and accessing 'http://go.gateway-3ds.com'.
 Select the option `Backup System NAND` and press `START` to dump your NAND to your SD card. The SD card should then contain a file `NAND.bin`.
